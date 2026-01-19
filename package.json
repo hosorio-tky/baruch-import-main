@@ -1,0 +1,32 @@
+{
+  "name": "baruch-import",
+  "version": "1.0.0",
+  "description": "Script de importación masiva de propiedades a Strapi",
+  "type": "module",
+  "main": "src/import-properties.ts",
+  "scripts": {
+    "import": "tsx src/import-properties.ts",
+    "import:properties": "tsx src/import-properties.ts",
+    "dev": "tsx watch src/import-properties.ts"
+  },
+  "keywords": [
+    "strapi",
+    "import",
+    "csv",
+    "properties"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.1",
+    "undici": "^6.19.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  }
+}
+

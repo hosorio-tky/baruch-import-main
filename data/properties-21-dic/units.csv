@@ -1,0 +1,41 @@
+property_title,housing_number,bedrooms,built_area,price,storage_room,garage,is_available,bathrooms,exterior_area,floor
+Atalaya de Atabal,Atalaya V10,4,254,614000,FALSE,FALSE,TRUE,3,67,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_ATALAYA_I_V10_2_4a93a11efe.pdf
+Atalaya de Atabal,Atalaya V32,4,274,625000,FALSE,FALSE,TRUE,3,89,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_ATALAYA_I_V32_1_b56f195d72.pdf
+Zeta Place,A-A-1-C,1,58,236000,TRUE,TRUE,TRUE,1,0,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_7_A_A_1_C_a24625c85b.pdf
+Zeta Place,B-B-3-A,1,62,266000,TRUE,TRUE,TRUE,1,7,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_62_B_B_3_A_1b9ab12050.pdf
+Zeta Place,B-B-1-D,3,117,464000,TRUE,TRUE,TRUE,2,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_45_B_B_1_D_63e8726d6d.pdf
+Zeta Place,A-A-1-B,2,94,394000,TRUE,TRUE,TRUE,2,57,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_6_A_A_1_B_2227b928a2.pdf
+Idilia Aire,VI-1-2-0-A,2,105,472000,TRUE,TRUE,TRUE,2,44,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_AIRE_1_2_0_A_f7c31da6cc.pdf
+Idilia Aire,VI-1-2-2-B,3,128,730000,TRUE,TRUE,TRUE,2,163,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_AIRE_1_2_2_B_99c91fcd6e.pdf
+Idilia Aire,VI-2-2-0-C,2,104,422000,TRUE,TRUE,TRUE,2,47,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_AIRE_2_2_0_C_92a56836a7.pdf
+Idilia Aire,VI-2-2-1-A,2,123,424000,TRUE,TRUE,TRUE,2,40,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_AIRE_2_2_1_A_6c823406dd.pdf
+Idilia Aire,VI-2-1-AT-A,3,130,703000,TRUE,TRUE,TRUE,2,129,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_AIRE_2_1_AT_A_2fec511192.pdf
+Idilia Aire,VI-3-2-1-A,2,102,426000,TRUE,TRUE,TRUE,2,32,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_AIRE_3_2_1_A_f25cf99597.pdf
+Asira Granada,V3D.03U,3,229,397000,FALSE,TRUE,TRUE,3,69,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_2245_V3_D3_U_Plano_Vivienda_Granada_pdf_35ecd44b29.pdf
+Asira Granada,V3D.01U,3,223,441000,FALSE,TRUE,TRUE,3,99,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_2245_V3_D01_U_Plano_Vivienda_Granada_pdf_908b88ccdb.pdf
+Habitat Alborán - Bora,1-0-A,2,111,761500,TRUE,TRUE,TRUE,2,60,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_1_0_A_b4ac332218.pdf
+Habitat Alborán - Bora,2-0-A,2,115,884000,TRUE,TRUE,TRUE,2,100,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_2_0_A_d80ceb35d2.pdf
+Habitat Alborán - Bora,2-0-B,3,142,1077000,TRUE,TRUE,TRUE,2,67,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_2_0_B_db2e3c7a59.pdf
+Habitat Alborán - Bora,2-5-A,2,107,1364500,TRUE,TRUE,TRUE,2,98,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_2_5_A_0130a9b756.pdf
+Etherna Homes II,1A1-P00-B,2,106,372000,TRUE,TRUE,TRUE,2,122,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_1_A1_P00_B_937db37ffa.pdf
+Etherna Homes II,1A2-P01-A,2,107,325000,TRUE,TRUE,TRUE,2,22,
+Etherna Homes II,1A2-P01-B,1,65,215000,TRUE,TRUE,TRUE,1,20,
+Etherna Homes II,1A2-PAT-A,2,88,412000,TRUE,TRUE,TRUE,2,44,
+Etherna Homes II,1A2-P00-B,2,104,343000,TRUE,TRUE,TRUE,2,55,
+Etherna Homes II,1A3-P01-A,2,110,317000,TRUE,TRUE,TRUE,2,22,
+Etherna Homes II,1B1-P00-B,2,105,327000,TRUE,TRUE,TRUE,2,55,
+Etherna Homes II,1B3-PAT-B,2,98,440000,TRUE,TRUE,TRUE,2,50,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_BQ_1_B_PT_3_PAT_B_ed78d48f59.pdf
+Etherna Homes II,4A1-P01-A,2,107,375000,TRUE,TRUE,TRUE,2,22,
+Etherna Homes II,4A1-P02-C,3,134,558000,TRUE,TRUE,TRUE,3,32,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_4_A1_P02_C_fe4f2d4ef7.pdf
+Etherna Homes II,4A1-P00-B,2,139,521000,TRUE,TRUE,TRUE,2,114,
+Etherna Homes II,4A2-P02-A,2,113,423000,TRUE,TRUE,TRUE,2,16,
+Etherna Homes II,4A2-PAT-A,2,98,489000,TRUE,TRUE,TRUE,2,50,
+Etherna Homes II,4A3-P01-B,1,65,259000,TRUE,TRUE,TRUE,1,20,
+Etherna Homes II,4B2-P01-B,2,91,330000,TRUE,TRUE,TRUE,2,27,
+Etherna Homes II,4B2-PAT-A,2,100,508000,TRUE,TRUE,TRUE,2,73,https://inviting-angel-c3362cfe53.media.strapiapp.com/baruch_real_estate_4_B2_PAT_A_e6eb32980b.pdf
+Etherna Homes II,4B2-P00-B,2,102,416000,TRUE,TRUE,TRUE,2,64,
+Etherna Homes II,6A1-P01-A,2,107,447000,TRUE,TRUE,TRUE,2,22,
+Etherna Homes II,6A1-P02-C,2,110,463000,TRUE,TRUE,TRUE,2,17,
+Etherna Homes II,6A1-P00-A,1,76,370000,TRUE,TRUE,TRUE,1,56,
+Etherna Homes II,6B1-P01-C,2,110,433000,TRUE,TRUE,TRUE,2,22,
+Etherna Homes II,6B2-P02-C,2,113,467000,TRUE,TRUE,TRUE,2,16,

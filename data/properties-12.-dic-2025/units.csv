@@ -1,0 +1,174 @@
+property_title,housing_number,bedrooms,built_area,price,storage_room,garage,is_available,bathrooms,exterior_area,floor
+Aby Middle,1 Segundo A,3,131,468000,TRUE,TRUE,TRUE,2,76,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_2215_VL_01_0_02_A_Plano_Vivienda_Estepona_1b6584bbc0.pdf
+Aby Middle,1 Segundo D,2,121,390000,TRUE,TRUE,TRUE,2,60,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_1_SEGUNDO_D_3dd675c526.pdf
+Aby Middle,3 Primero A,3,124,327000,TRUE,TRUE,TRUE,2,27,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_3_PRIMERO_A_3852138294.pdf
+Aby Middle,6 Primero C,2,103,292000,TRUE,TRUE,TRUE,2,29,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_2215_VL_06_0_01_C_Plano_Vivienda_Estepona_0523d5601e.pdf
+Aralia Málaga,1º A,1,56,220000,TRUE,TRUE,TRUE,1,0,https://inviting-angel-c3362cfe53.media.strapiapp.com/Planos_Aralia_Viviendas_VENTA_5_dd762e79bd.pdf
+Aralia Málaga,Bajo D,2,106,360000,TRUE,TRUE,TRUE,2,26,https://inviting-angel-c3362cfe53.media.strapiapp.com/Planos_Aralia_Viviendas_VENTA_4_8a28675ded.pdf
+Aralia Málaga,2º E,2,76,305000,TRUE,TRUE,TRUE,2,5,https://inviting-angel-c3362cfe53.media.strapiapp.com/Planos_Aralia_Viviendas_VENTA_14_02ee84d165.pdf
+Aralia Málaga,1º B,2,75,285000,TRUE,TRUE,TRUE,2,6,https://inviting-angel-c3362cfe53.media.strapiapp.com/Planos_Aralia_Viviendas_VENTA_6_d706fb4fe0.pdf
+Bahía,VI-01 -01 -2 -C ,3,116,655000,TRUE,TRUE,TRUE,2,82,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B1_V_11010_B112_Cpdf_81c8eff320.pdf
+Bahía,VI-02 -01 -2 -B ,2,99,519000,TRUE,TRUE,TRUE,2,41,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B2_V_11028_B212_Bpdf_f4e21f54f7.pdf
+Bahía,VI-02 -02 -BJ -B ,2,92,,TRUE,TRUE,FALSE,2,29,
+Bahía,VI-03 -01 -2 -C ,3,116,620000,TRUE,TRUE,TRUE,2,82,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B3_V_11054_B312_Cpdf_e770e0123f.pdf
+Bahía,VI-03 -01 -AT -A ,2,86,550000,TRUE,TRUE,TRUE,2,66,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B3_V_11056_B313_Apdf_ef76590408.pdf
+Bahía,VI-04 -01 -BJ -B ,2,107,443000,TRUE,TRUE,TRUE,2,21,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B4_V_11070_B4_10_Bpdf_5c3a7d9958.pdf
+Bahía,VI-05 -01 -BJ -C ,3,106,470000,TRUE,TRUE,TRUE,2,21,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B5_V_11091_B5_10_Cpdf_c0aacde65e.pdf
+Bahía,VI-05 -02 -AT -A ,2,86,545000,TRUE,TRUE,TRUE,2,65,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B3_V_11056_B313_Apdf_ef76590408.pdf
+Bahía,VI-06 -01 -BJ -B ,2,92,425000,TRUE,TRUE,TRUE,2,29,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B6_V_11114_B6_10_Bpdf_dd8714b78b.pdf
+Bahía,VI-06 -02 -2 -A ,2,109,540000,TRUE,TRUE,TRUE,2,89,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_B6_V_11129_B6_22_Apdf_17a25c9339.pdf
+Haiku,HS-1-1-0A,3,130,,TRUE,TRUE,FALSE,2,55,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V1_91d76743b9.pdf
+Haiku,HS-1-1-0B,2,81,613000,TRUE,TRUE,TRUE,2,31,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V2_a214e0bc66.pdf
+Haiku,HS-1-1-1A,3,103,,TRUE,TRUE,FALSE,2,42,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V3_49ad7b5630.pdf
+Haiku,HS-1-1-1B,2,127,569000,TRUE,TRUE,TRUE,2,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V4_c0145de4e3.pdf
+Haiku,HS-1-1-1C,2,81,528000,TRUE,TRUE,TRUE,3,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V6_b6b52e74c9.pdf
+Haiku,HS-1-1-2A,3,112,999000,TRUE,TRUE,TRUE,3,26,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V7_850287d817.pdf
+Haiku,HS-1-1-2B,3,165,,TRUE,TRUE,FALSE,3,20,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V8_35d55c175b.pdf
+Haiku,HS-1-1-2C,2,81,579000,TRUE,TRUE,TRUE,2,23,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V9_eaec930a49.pdf
+Haiku,HS-1-2-0A,2,81,581000,TRUE,TRUE,TRUE,2,31,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V10_b833d14453.pdf
+Haiku,HS-1-2-0B,2,86,658000,TRUE,TRUE,TRUE,2,51,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V11_951f037fbc.pdf
+Haiku,HS-1-2-1A,2,127,573000,TRUE,TRUE,TRUE,2,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V12_ecc35d28e9.pdf
+Haiku,HS-1-2-1B,2,87,671000,TRUE,TRUE,TRUE,2,38,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V13_7987dc2d65.pdf
+Haiku,HS-1-2-1C,2,81,582000,TRUE,TRUE,TRUE,2,41,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V14_5ce3ddf0e1.pdf
+Haiku,HS-1-2-1D,2,86,500000,TRUE,TRUE,TRUE,3,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V15_ee6bae3891.pdf
+Haiku,HS-1-2-2A,3,165,,TRUE,TRUE,FALSE,3,20,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V16_86f2c81a39.pdf
+Haiku,HS-1-2-2B,3,108,999000,TRUE,TRUE,TRUE,3,24,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V17_c86b7c814b.pdf
+Haiku,HS-1-2-2C,2,81,642000,TRUE,TRUE,TRUE,2,36,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V18_6cab843538.pdf
+Haiku,HS-1-2-2D,2,86,516000,TRUE,TRUE,TRUE,2,23,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V19_37300ccf1f.pdf
+Haiku,HS-2-1-0A,3,103,730000,TRUE,TRUE,TRUE,2,55,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V20_a4aab5ff68.pdf
+Haiku,HS-2-1-0B,2,127,,TRUE,TRUE,FALSE,2,31,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V21_07a498d0ff.pdf
+Haiku,HS-2-1-1A,3,103,,TRUE,TRUE,FALSE,2,42,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V22_614d5278b9.pdf
+Haiku,HS-2-1-1B,2,127,,TRUE,TRUE,FALSE,2,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V23_675441dfcd.pdf
+Haiku,HS-2-1-1C,2,81,528000,TRUE,TRUE,TRUE,3,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V24_7ddbd506e9.pdf
+Haiku,HS-2-1-2A,3,112,,TRUE,TRUE,FALSE,3,26,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V25_833e008935.pdf
+Haiku,HS-2-1-2B,3,165,,TRUE,TRUE,FALSE,3,20,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V26_9b320f7890.pdf
+Haiku,HS-2-1-2C,2,81,579000,TRUE,TRUE,TRUE,2,23,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V27_fdf2deeb44.pdf
+Haiku,HS-2-2-0A,2,127,546000,TRUE,TRUE,TRUE,2,31,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V28_ff4fb0498d.pdf
+Haiku,HS-2-2-0B,2,87,671000,TRUE,TRUE,TRUE,2,51,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V29_431c43c2fd.pdf
+Haiku,HS-2-2-1A,2,127,558000,TRUE,TRUE,TRUE,2,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V30_c86217bc60.pdf
+Haiku,HS-2-2-1B,2,87,676000,TRUE,TRUE,TRUE,2,38,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V31_8f431826ce.pdf
+Haiku,HS-2-2-1C,2,81,611000,TRUE,TRUE,TRUE,2,44,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V32_7c8612f382.pdf
+Haiku,HS-2-2-1D,2,87,500000,TRUE,TRUE,TRUE,3,28,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V33_9828bdcf66.pdf
+Haiku,HS-2-2-2A,3,165,,TRUE,TRUE,FALSE,3,20,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V34_60e8a975a6.pdf
+Haiku,HS-2-2-2B,3,108,999000,TRUE,TRUE,TRUE,3,24,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V35_199c53a40d.pdf
+Haiku,HS-2-2-2C,2,81,616000,TRUE,TRUE,TRUE,2,38,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V36_d4156121f7.pdf
+Haiku,HS-2-2-2D,2,86,516000,TRUE,TRUE,TRUE,3,23,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V37_1dd917f94a.pdf
+Haiku,HR-R1,3,217,1182500,TRUE,TRUE,TRUE,3,34,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V38_e552669993.pdf
+Haiku,HR-R2,3,202,959200,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V39_cf0380d632.pdf
+Haiku,HR-R3,3,202,959200,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V40_bf169f9643.pdf
+Haiku,HR-R4,3,202,959200,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V41_619be0cf66.pdf
+Haiku,HR-R5,3,203,,TRUE,TRUE,FALSE,3,37,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V42_9dc54766b1.pdf
+Haiku,HR-R6,3,197,1020800,TRUE,TRUE,TRUE,3,34,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V43_76a20a85bb.pdf
+Haiku,HR-R7,3,191,971300,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V44_ff6f308d72.pdf
+Haiku,HR-R8,3,191,969100,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V45_23f6eb5c33.pdf
+Haiku,HR-R9,3,191,970200,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V46_3c94549b07.pdf
+Haiku,HR-R10,3,192,1020800,TRUE,TRUE,TRUE,3,37,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V47_e307fa3242.pdf
+Haiku,HR-R11,3,193,1021900,TRUE,TRUE,TRUE,3,37,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V48_bc892466cc.pdf
+Haiku,HR-R12,3,192,959200,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V49_6c0b48cc3e.pdf
+Haiku,HR-R13,3,192,959200,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V50_0eea4d47d9.pdf
+Haiku,HR-R14,3,192,959200,TRUE,TRUE,TRUE,3,33,https://inviting-angel-c3362cfe53.media.strapiapp.com/Haiku_Baruch_V51_b18eb146aa.pdf
+Haiku,HR-R15,3,199,1145100,TRUE,TRUE,TRUE,3,34,
+Infinity Views,6,3,161,347000,TRUE,TRUE,TRUE,2,35,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_VT_06_b07c173f2b.pdf
+Infinity Views,11,3,157,349000,TRUE,TRUE,TRUE,2,42,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_PLANO_VT_11_f418ae2c2b.pdf
+Infinity Views,16,3,178,418000,TRUE,TRUE,TRUE,2,55,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_PLANO_VT_16_95c9b6addd.pdf
+Infinity Views,19,3,165,368000,TRUE,TRUE,TRUE,2,85,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_PLANO_VT_19_bed327271c.pdf
+The Kove,VI-01-01-BJ-A,2,93,385000,TRUE,TRUE,TRUE,2,94,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_0101_BJA_5df4bfb3e7.pdf
+The Kove,VI-01-01-1-A,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-01-01-1-B,3,118,512000,TRUE,TRUE,TRUE,2,119,
+The Kove,VI-01-01-2-A,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-01-01-3-A,2,93,450000,TRUE,TRUE,TRUE,2,94,
+The Kove,VI-01-02-BJ-A,1,83,,TRUE,TRUE,FALSE,2,84,
+The Kove,VI-01-02-BJ-B,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-01-02-1-A,2,94,,TRUE,TRUE,FALSE,2,95,
+The Kove,VI-01-02-1-B,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-01-02-2-A,2,94,,TRUE,TRUE,FALSE,2,95,
+The Kove,VI-01-02-2-B,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-01-02-3-A,2,94,,TRUE,TRUE,FALSE,2,95,
+The Kove,VI-01-02-3-B,2,93,430000,TRUE,TRUE,TRUE,2,94,
+The Kove,VI-01-03-BJ-A,3,108,,TRUE,TRUE,FALSE,2,109,
+The Kove,VI-01-03-BJ-B,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-01-03-1-A,3,118,497000,TRUE,TRUE,TRUE,2,119,
+The Kove,VI-01-03-1-B,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-01-03-2-A,3,118,,TRUE,TRUE,FALSE,2,119,
+The Kove,VI-01-03-2-B,2,93,422000,TRUE,TRUE,TRUE,2,94,
+The Kove,VI-01-03-3-A,3,155,749000,TRUE,TRUE,TRUE,2,156,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_010303_A_45a3395a46.pdf
+The Kove,VI-02-02-1-A,2,94,435000,TRUE,TRUE,TRUE,2,95,
+The Kove,VI-02-02-3-A,2,102,535000,TRUE,TRUE,TRUE,2,103,
+The Kove,VI-02-03-BJ-A,3,108,500000,TRUE,TRUE,TRUE,2,109,
+The Kove,VI-02-03-BJ-B,2,92,,TRUE,TRUE,FALSE,2,93,
+The Kove,VI-02-03-1-A,3,118,540000,TRUE,TRUE,TRUE,2,119,
+The Kove,VI-02-03-1-B,2,93,430000,TRUE,TRUE,TRUE,2,94,
+The Kove,VI-02-03-2-A,3,118,565000,TRUE,TRUE,TRUE,2,119,
+The Kove,VI-02-03-2-B,2,93,450000,TRUE,TRUE,TRUE,2,94,
+The Kove,VI-02-03-3-A,3,155,,TRUE,TRUE,FALSE,2,156,
+The Kove,VI-03-01-BJ-A,2,106,,TRUE,TRUE,FALSE,2,107,
+The Kove,VI-03-01-BJ-B,3,117,565000,TRUE,TRUE,TRUE,2,118,
+The Kove,VI-03-01-1-A,2,106,465000,TRUE,TRUE,TRUE,2,107,
+The Kove,VI-03-01-1-B,3,130,570000,TRUE,TRUE,TRUE,2,131,
+The Kove,VI-03-01-2-A,2,106,,TRUE,TRUE,FALSE,2,107,
+The Kove,VI-03-02-BJ-A,2,104,,TRUE,TRUE,FALSE,2,105,
+The Kove,VI-03-02-BJ-B,2,93,,TRUE,TRUE,FALSE,2,94,
+The Kove,VI-03-02-1-A,2,104,,TRUE,TRUE,FALSE,2,105,
+The Kove,VI-03-02-1-B,2,105,,TRUE,TRUE,FALSE,2,106,
+The Kove,VI-03-02-2-A,2,104,,TRUE,TRUE,FALSE,2,105,
+The Kove,VI-03-02-2-B,2,105,,TRUE,TRUE,FALSE,2,106,
+The Kove,VI-03-02-3-A,2,113,,TRUE,TRUE,FALSE,2,114,
+The Kove,VI-03-03-BJ-A,3,117,,TRUE,TRUE,FALSE,2,118,
+The Kove,VI-03-03-BJ-B,2,106,,TRUE,TRUE,FALSE,2,107,
+The Kove,VI-03-03-1-A,3,130,,TRUE,TRUE,FALSE,2,131,
+The Kove,VI-03-03-1-B,2,106,445000,TRUE,TRUE,TRUE,2,107,
+The Kove,VI-03-03-2-A,3,130,,TRUE,TRUE,FALSE,2,131,
+The Kove,VI-03-03-2-B,2,106,,TRUE,TRUE,FALSE,2,107,
+The Kove,VI-03-03-3-A,3,167,,TRUE,TRUE,FALSE,2,168,
+The Kove,VI-03-03-3-B,2,115,,TRUE,TRUE,FALSE,2,116,
+The Kove,04-01-BJ-A,2,95,420000,TRUE,TRUE,TRUE,2,29,
+The Kove,04-01-BJ-B,3,117,540000,TRUE,TRUE,TRUE,2,45,
+The Kove,04-01-01-A,2,95,410000,TRUE,TRUE,TRUE,2,14,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_040101_A_196fbbe2d1.pdf
+The Kove,04-01-01-B,3,117,528000,TRUE,TRUE,TRUE,2,22,
+The Kove,04-01-02-A,2,95,430000,TRUE,TRUE,TRUE,2,14,
+The Kove,04-01-02-B,3,117,560000,TRUE,TRUE,TRUE,2,22,
+The Kove,04-01-03-A,2,95,447000,TRUE,TRUE,TRUE,2,14,
+The Kove,04-01-03-B,3,117,570000,TRUE,TRUE,TRUE,2,22,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_040103_B_68aa3796de.pdf
+The Kove,04-02-BJ-A,2,95,420000,TRUE,TRUE,TRUE,2,29,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_0402_BJA_4f11f3a389.pdf
+The Kove,04-02-BJ-B,2,102,440000,TRUE,TRUE,TRUE,2,41,
+The Kove,04-02-01-B,2,103,,TRUE,TRUE,FALSE,2,20,
+The Kove,04-02-02-A,2,95,430000,TRUE,TRUE,TRUE,2,14,
+The Kove,04-02-03-A,2,95,455000,TRUE,TRUE,TRUE,2,14,
+The Kove,04-02-AT-B,3,121,,TRUE,TRUE,FALSE,2,112,
+The Kove,04-03-01-B,2,95,410000,TRUE,TRUE,TRUE,2,14,
+The Kove,04-03-02-A,2,103,460000,TRUE,TRUE,TRUE,2,20,
+The Kove,04-04-01-A,3,117,548000,TRUE,TRUE,TRUE,2,22,
+The Kove,05-01-BJ-A,2,100,455000,TRUE,TRUE,TRUE,2,20,
+The Kove,05-01-BJ-B,2,127,545000,TRUE,TRUE,TRUE,2,33,
+The Kove,05-02-BJ-A,2,103,465000,TRUE,TRUE,TRUE,2,23,
+The Kove,05-02-BJ-B,2,102,455000,TRUE,TRUE,TRUE,2,17,
+The Kove,05-02-01-A,2,104,455000,TRUE,TRUE,TRUE,2,23,
+The Kove,05-02-01-B,2,100,450000,TRUE,TRUE,TRUE,2,17,
+The Kove,05-02-02-B,2,100,470000,TRUE,TRUE,TRUE,2,17,
+The Kove,05-03-BJ-A,3,128,600000,TRUE,TRUE,TRUE,2,27,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_0503_BJA_aa87fbc009.pdf
+The Kove,05-03-01-A,3,128,580000,TRUE,TRUE,TRUE,2,49,
+The Kove,05-03-AT-A,2,106,670000,TRUE,TRUE,TRUE,2,120,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_0503_ATA_c0da6cd27a.pdf
+The Kove,06-01-BJ-A,2,106,430000,TRUE,TRUE,TRUE,2,33,
+The Kove,06-01-BJ-B,3,117,550000,TRUE,TRUE,TRUE,2,154,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_0601_BJB_5f64653229.pdf
+The Kove,06-01-02-A,2,106,440000,TRUE,TRUE,TRUE,2,24,
+The Kove,06-01-03-B,3,130,,TRUE,TRUE,FALSE,2,26,
+The Kove,06-01-AT-A,2,113,630000,TRUE,TRUE,TRUE,2,83,
+The Kove,06-02-BJ-A,2,103,420000,TRUE,TRUE,TRUE,2,30,
+The Kove,06-02-BJ-B,2,93,410000,TRUE,TRUE,TRUE,2,30,
+The Kove,06-02-01-A,2,104,420000,TRUE,TRUE,TRUE,2,22,
+The Kove,06-02-02-B,2,105,440000,TRUE,TRUE,TRUE,2,22,
+The Kove,06-02-03-A,2,104,455000,TRUE,TRUE,TRUE,2,22,
+The Kove,06-03-BJ-A,3,119,585000,TRUE,TRUE,TRUE,2,90,
+The Kove,06-03-BJ-B,2,105,465000,TRUE,TRUE,TRUE,2,79,
+The Kove,06-03-BJ-C,2,106,445000,TRUE,TRUE,TRUE,2,43,https://inviting-angel-c3362cfe53.media.strapiapp.com/Baruch_Real_Estate_The_Kove_0603_BJC_908103f751.pdf
+The Kove,06-03-01-C,2,106,435000,TRUE,TRUE,TRUE,2,24,
+The Kove,06-03-02-A,3,118,620000,TRUE,TRUE,TRUE,2,70,
+The Palms,5,1,67,399000,TRUE,TRUE,TRUE,1,25,https://inviting-angel-c3362cfe53.media.strapiapp.com/Plano_comercial_The_Palms_5_250908_BLOQUE_01_5pdf_60beb4056e.pdf
+The Palms,8,1,63,440000,TRUE,TRUE,TRUE,1,48,https://inviting-angel-c3362cfe53.media.strapiapp.com/Plano_comercial_The_Palms_8_250908_BLOQUE_01_8_61a57e5a8f.pdf
+The Palms,41,1,67,439000,TRUE,TRUE,TRUE,1,18,https://inviting-angel-c3362cfe53.media.strapiapp.com/Plano_comercial_The_Palms_41_250908_BLOQUE_04_8pdf_3b7c3ddf64.pdf
+The Palms,65,1,67,479000,TRUE,TRUE,TRUE,1,20,https://inviting-angel-c3362cfe53.media.strapiapp.com/Plano_comercial_The_Palms_65_250908_BLOQUE_06_2pdf_944ef864a2.pdf
+The Palms,67,1,63,389000,TRUE,TRUE,TRUE,1,32,https://inviting-angel-c3362cfe53.media.strapiapp.com/Plano_comercial_The_Palms_67_250908_BLOQUE_06_4pdf_e1ab9dd0bd.pdf
+Zenith Estepona,1-1-C1,2,98,500000,TRUE,TRUE,TRUE,2,22,https://inviting-angel-c3362cfe53.media.strapiapp.com/01_1_C1_6342074c6d.pdf
+Zenith Estepona,1-2-D2,2,89,560000,TRUE,TRUE,TRUE,2,98,https://inviting-angel-c3362cfe53.media.strapiapp.com/01_2_D2_0936b8337c.pdf
+Zenith Estepona,2-1-C1,2,94,501000,TRUE,TRUE,TRUE,2,22,https://inviting-angel-c3362cfe53.media.strapiapp.com/02_1_C1_eb3ee69414.pdf
+Zenith Estepona,3-0-C0,2,95,499000,TRUE,TRUE,TRUE,2,93,https://inviting-angel-c3362cfe53.media.strapiapp.com/03_0_C0_cd764c2c0e.pdf
